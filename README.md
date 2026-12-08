@@ -2,7 +2,7 @@
 
 Training models across many clients without sharing raw data: optimization, heterogeneity, privacy, robustness and systems.
 
-**1,138 papers with code** out of 39,298 indexed · updated **December 02, 2026** · **[Browse and search all papers →](https://mtuann.github.io/papers/?topic=federated)**
+**1,138 papers with code** out of 39,403 indexed · updated **December 07, 2026** · **[Browse and search all papers →](https://mtuann.github.io/papers/?topic=federated)**
 
 **More lists:** [LLM Serving](https://github.com/mtuann/llm-serving-papers) · [RAG](https://github.com/mtuann/rag-papers) · [Agent CDN](https://github.com/mtuann/agent-cdn-papers) · [Backdoor Learning](https://github.com/mtuann/backdoor-ai-resources) · [Machine Unlearning](https://github.com/mtuann/machine-unlearning-papers)
 
