@@ -2,7 +2,7 @@
 
 Training models across many clients without sharing raw data: optimization, heterogeneity, privacy, robustness and systems.
 
-**1,142 papers with code** out of 39,596 indexed · updated **December 14, 2026** · **[Browse and search all papers →](https://mtuann.github.io/papers/?topic=federated)**
+**1,148 papers with code** out of 39,824 indexed · updated **December 19, 2026** · **[Browse and search all papers →](https://mtuann.github.io/papers/?topic=federated)**
 
 **More lists:** [LLM Serving](https://github.com/mtuann/llm-serving-papers) · [RAG](https://github.com/mtuann/rag-papers) · [Agent CDN](https://github.com/mtuann/agent-cdn-papers) · [Backdoor Learning](https://github.com/mtuann/backdoor-ai-resources) · [Machine Unlearning](https://github.com/mtuann/machine-unlearning-papers)
 
@@ -10,6 +10,7 @@ Training models across many clients without sharing raw data: optimization, hete
 
 | Date | Paper | Venue | Code |
 |---|---|---|---|
+| 2026-12-15 | [FedNDC: Neural Collapse-Based Dynamic Label Correction in Noisy Federated Learning](https://doi.org/10.1109/tnnls.2026.3753246)<br><sub>Ruihan Zhao, Yu Qiao Deng, Lin Wang et al.</sub> | IEEE TNNLS | [![stars](https://img.shields.io/github/stars/Cachination/FedNDC?style=flat&label=%E2%98%85)](https://github.com/Cachination/FedNDC) |
 | 2026-12-07 | [WeaveFuse: Coordinate-Level Knowledge Fusion with Dual-Signal Knowledge-Integrity Screening for One-Shot Federated Learning](https://arxiv.org/abs/2612.10896)<br><sub>Bowen Li, Yu Lu, Nan Jiang et al.</sub> | arXiv | [![stars](https://img.shields.io/github/stars/libowen0222/WeaveFuse?style=flat&label=%E2%98%85)](https://github.com/libowen0222/WeaveFuse) |
 | 2026-12-07 | [Babel-FL: Backbone Heterogeneity Confines Backdoors in Embedding-Level Federated Learning](https://arxiv.org/abs/2612.11932)<br><sub>Mujtaba Nazari, Arslan Bisharat, Khushboo Bhadauria et al.</sub> | arXiv | [![stars](https://img.shields.io/github/stars/arslanbisharat/Babel-FL?style=flat&label=%E2%98%85)](https://github.com/arslanbisharat/Babel-FL) |
 | 2026-12-01 | [Spike-FL: Open-Source Federated Learning Framework for Spiking Neural Networks](https://arxiv.org/abs/2612.08151)<br><sub>Ioannis Kaskampas, Zalfa Jouni, Spyridon Raptis et al.</sub> | arXiv | [![stars](https://img.shields.io/github/stars/iKaskampas/Spike-FL?style=flat&label=%E2%98%85)](https://github.com/iKaskampas/Spike-FL) |
@@ -206,10 +207,9 @@ Training models across many clients without sharing raw data: optimization, hete
 | 2025-11-03 | [Federated nnU-Net for Privacy-Preserving Medical Image Segmentation](https://doi.org/10.1038/s41598-025-22239-0)<br><sub>Grzegorz Skorupko, Fotios Avgoustidis, Carlos Martín-Isla et al.</sub> | Scientific Reports | [![stars](https://img.shields.io/github/stars/faildeny/FednnUNet?style=flat&label=%E2%98%85)](https://github.com/faildeny/FednnUNet) |
 | 2025-11-01 | [FLARE: Adaptive Multi-Dimensional Reputation for Robust Client Reliability in Federated Learning](https://doi.org/10.48550/arxiv.2511.14715)<br><sub>Younesi, Abolfazl, Kiss et al.</sub> | arXiv | [![stars](https://img.shields.io/github/stars/Anonymous0-0paper/FLARE?style=flat&label=%E2%98%85)](https://github.com/Anonymous0-0paper/FLARE) |
 | 2025-10-31 | [DP-FedPGN: Finding Global Flat Minima for Differentially Private Federated Learning via Penalizing Gradient Norm](https://doi.org/10.48550/arXiv.2510.27504)<br><sub>Junkang Liu, Yuxuan Tian, Fanhua Shang et al.</sub> | arXiv | [![stars](https://img.shields.io/github/stars/junkangLiu0/DP-FedPGN?style=flat&label=%E2%98%85)](https://github.com/junkangLiu0/DP-FedPGN) |
-| 2025-10-30 | [FedDPGu: Adaptive Prompt-tuning with Built-in Unlearning for Federated Learning](https://doi.org/10.21203/rs.3.rs-7488594/v1)<br><sub>Lishan Yang, Wei Emma Zhang, Ali Shakeri et al.</sub> |  | [![stars](https://img.shields.io/github/stars/gotobcn8/FedDPG?style=flat&label=%E2%98%85)](https://github.com/gotobcn8/FedDPG) |
+| 2025-10-30 | [FedDPGu: Adaptive Prompt-tuning with Built-in Unlearning for Federated Learning](https://doi.org/10.21203/rs.3.rs-7488594/v1)<br><sub>Lishan Yang, Wei Emma Zhang, Ali Shakeri et al.</sub> | International Journal of Data Science and Analytics | [![stars](https://img.shields.io/github/stars/gotobcn8/FedDPG?style=flat&label=%E2%98%85)](https://github.com/gotobcn8/FedDPG) |
 | 2025-10-30 | [Accurate Target Privacy Preserving Federated Learning Balancing Fairness and Utility](https://openreview.net/forum?id=7m8uIGccmz)<br><sub>Kangkang Sun, Jiayuan Wu, Minyi Guo et al.</sub> | INFOCOM 2026 | [![stars](https://img.shields.io/github/stars/szpsunkk/FedPF?style=flat&label=%E2%98%85)](https://github.com/szpsunkk/FedPF) |
 | 2025-10-25 | [CFL-SparseMed: Communication-Efficient Federated Learning for Medical Imaging with Top-k Sparse Updates](https://doi.org/10.48550/arXiv.2510.24776)<br><sub>Gousia Habib, Aniket Bhardwaj, Ritvik Sharma et al.</sub> | arXiv | [![stars](https://img.shields.io/github/stars/Aniket2241/APK_contruct?style=flat&label=%E2%98%85)](https://github.com/Aniket2241/APK_contruct) |
-| 2025-10-23 | [On the Out-of-Distribution Backdoor Attack for Federated Learning](https://openreview.net/forum?id=1ULkkM8jO8)<br><sub>Jin-Sen Xu, Zikai Zhang, Rui Hu</sub> | MobiHoc 2025 | [![stars](https://img.shields.io/github/stars/JiiahaoXU/SoDa-BNGuard?style=flat&label=%E2%98%85)](https://github.com/JiiahaoXU/SoDa-BNGuard) |
 
 ---
 
